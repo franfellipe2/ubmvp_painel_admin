@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "514815313133",
+    "project_id": "ubmvp-8a77a",
+    "storage_bucket": "ubmvp-8a77a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514815313133:android:e74fc68ac8ccf9622338e4",
+        "android_client_info": {
+          "package_name": "com.example.painel_central"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3itU2kv5lMvBpKjg20tPRpYVZvcCiJNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
